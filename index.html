@@ -450,8 +450,9 @@ select{font:inherit;font-weight:800;padding:8px 10px;border-radius:12px;border:1
   setInterval(function(){var st=$('saveState');var t=dirty?'未保存':(savedOnce?'✓ 保存済み':'');if(st.textContent!==t){st.textContent=t;st.className='state'+(dirty?' dirty':'')}moreHint()},300);
   popSel.onchange=function(){loadPop(popSel.value)};
   fetch('pops/index.json').then(function(r){return r.json()}).then(function(list){
-    if(Array.isArray(list)&&list.length){var keep=popSel.value;POPS=list;fillSel();if(POPS.some(function(p){return p.id===keep}))popSel.value=keep;if(popSel.value!==curPop)loadPop(popSel.value)}
+    if(Array.isArray(list)&&list.length){var keep=popSel.value,w2=new URLSearchParams(location.hash.slice(1)).get('pop');if(w2&&list.some(function(p){return p.id===w2}))keep=w2;POPS=list;fillSel();if(POPS.some(function(p){return p.id===keep}))popSel.value=keep;if(popSel.value!==curPop)loadPop(popSel.value)}
   }).catch(function(){});
+  var hp0=new URLSearchParams(location.hash.slice(1)),want=hp0.get('pop');if(want&&POPS.some(function(p){return p.id===want}))popSel.value=want;
   loadPop(popSel.value).then(function(){var hp=new URLSearchParams(location.hash.slice(1));if(hp.get('theme'))document.documentElement.dataset.theme=hp.get('theme');if(hp.get('sel')){var se=elOf(hp.get('sel'));if(se)select(se)}
     if(location.hash.indexOf('#shot')===0){var id=location.hash.slice(6);(id&&id!==curPop?loadPop(id):Promise.resolve()).then(function(){setTimeout(window.__popShot,1500)})}});
   if(window.claude&&window.claude.use){
