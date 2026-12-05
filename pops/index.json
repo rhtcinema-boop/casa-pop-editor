@@ -30,6 +30,11 @@
   "kind": "flat"
  },
  {
+  "id": "gold120k_ueno",
+  "name": "上野 GOLD 120,000",
+  "kind": "flat"
+ },
+ {
   "id": "item8",
   "name": "ITEM CARD 全8種類 説明",
   "kind": "flat"
@@ -37,6 +42,11 @@
  {
   "id": "kashitaku_ueno",
   "name": "貸卓 casa上野",
+  "kind": "flat"
+ },
+ {
+  "id": "recruit_blue",
+  "name": "店長候補アルバイト募集中 青",
   "kind": "flat"
  },
  {
