@@ -47,7 +47,7 @@
  {
   "id": "recruit_blue",
   "name": "店長候補アルバイト募集中 青",
-  "kind": "flat"
+  "kind": "layers"
  },
  {
   "id": "sapporo",
