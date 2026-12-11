@@ -80,6 +80,11 @@
   "kind": "flat"
  },
  {
+  "id": "kohaku200k",
+  "name": "紅白ポカ合戦 200,000",
+  "kind": "flat"
+ },
+ {
   "id": "recruit_blue",
   "name": "店長候補アルバイト募集中 青",
   "kind": "layers"
