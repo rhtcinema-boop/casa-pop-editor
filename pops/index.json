@@ -25,6 +25,11 @@
   "kind": "flat"
  },
  {
+  "id": "baccarat100k",
+  "name": "バカラトナメ 100K",
+  "kind": "flat"
+ },
+ {
   "id": "derbyboat",
   "name": "DERBY × BOAT 遊び方",
   "kind": "layers"
