@@ -80,6 +80,11 @@
   "kind": "flat"
  },
  {
+  "id": "kohaku100k",
+  "name": "紅白ポカ合戦 100,000",
+  "kind": "flat"
+ },
+ {
   "id": "kohaku200k",
   "name": "紅白ポカ合戦 200,000",
   "kind": "flat"
