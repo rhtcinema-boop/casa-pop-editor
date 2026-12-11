@@ -40,6 +40,31 @@
   "kind": "flat"
  },
  {
+  "id": "jopt15",
+  "name": "JOPT 15TICKETS",
+  "kind": "flat"
+ },
+ {
+  "id": "jopt21",
+  "name": "JOPT 21TICKETS",
+  "kind": "flat"
+ },
+ {
+  "id": "jopt9",
+  "name": "JOPT 9TICKETS",
+  "kind": "flat"
+ },
+ {
+  "id": "jopt_week",
+  "name": "JOPT WEEK 84TICKETS",
+  "kind": "flat"
+ },
+ {
+  "id": "jopt_weekend",
+  "name": "JOPT WEEKEND 42TICKETS",
+  "kind": "flat"
+ },
+ {
   "id": "kashitaku_ueno",
   "name": "貸卓 casa上野",
   "kind": "flat"
